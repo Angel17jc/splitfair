@@ -19,7 +19,7 @@
 
     <properties>
         <java.version>21</java.version>
-        <mapstruct.version>1.6.3</mapstruct.version>
+        <mapstruct.version>1.7.0</mapstruct.version>
         <jjwt.version>0.13.0</jjwt.version>
         <!-- Version minima de la API de Docker que exige el daemon. docker-java
              negocia por defecto una anterior y Docker Desktop la rechaza con
@@ -27,7 +27,7 @@
              Overridable: -Ddocker.api.version=1.43 -->
         <docker.api.version>1.44</docker.api.version>
         <logstash.encoder.version>8.0</logstash.encoder.version>
-        <bucket4j.version>8.20.0</bucket4j.version>
+        <bucket4j.version>8.24.0</bucket4j.version>
     </properties>
 
     <dependencies>
